@@ -8,7 +8,8 @@ window.portfolioConfig = Object.freeze({
   instagram: "pedropgnr",
   github: "",
   projectDownloads: {
-    "MNSN — Métodos Numéricos Computacionales": "downloads/GaussJordan.zip"
+    "MNSN — Métodos Numéricos Computacionales": "downloads/GaussJordan.zip",
+    "PetFindr — Búsqueda y reporte de mascotas": "downloads/PetFindrProceso.zip"
   },
   about: "Soy estudiante de Ingeniería en Software en el ITSON y actualmente curso el 3er año. Hablo español e inglés.",
   skills: [
