@@ -227,11 +227,11 @@ textarea {
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
   gap: 18px;
 }
 
-.project-card {
+.project-card { display: flex; flex-direction: column;
   min-width: 0;
   padding: 22px;
   background: #fff;
@@ -246,7 +246,7 @@ textarea {
   overflow-wrap: anywhere;
 }
 
-.project-card__description {
+.project-card__description { max-width: 75ch;
   min-height: 48px;
   margin: 0 0 16px;
   color: #596579;
@@ -287,8 +287,8 @@ textarea {
 
 .project-card__actions {
   display: flex;
-  gap: 8px;
-  margin-top: 18px;
+  gap: 8px; flex-wrap: wrap;
+  margin-top: auto; padding-top: 18px;
 }
 
 .btn--compact {
