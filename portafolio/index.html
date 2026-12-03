@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#121a33">
+    <meta name="description" content="Portafolio personal de Pedro Preciado, estudiante de Ingeniería de Software.">
+    <title>Pedro Preciado | Portafolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/config.js" defer></script>
+    <script src="js/sprites.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <div class="game">
+      <aside class="pause-menu">
+        <div class="pause-menu__bar">
+          <a class="brand" href="#inicio" aria-label="Ir al inicio">
+            <span class="brand__face" data-sprite="hero" aria-hidden="true"></span>
+            <span class="brand__name" data-bind="name">Portafolio</span>
+          </a>
+          <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Abrir menú">Menú</button>
+        </div>
+        <div class="pause-menu__panel" id="siteNav">
+          <div class="window window--small">
+            <p class="player-role" data-bind="role">Estudiante de Ingeniería de Software</p>
+            <p class="player-place"><span data-sprite="coin" aria-hidden="true"></span><span data-bind="location">Ciudad Obregón, Sonora</span></p>
+          </div>
+          <nav class="menu-list" aria-label="Navegación principal">
+            <a href="#inicio" data-nav="inicio">Inicio</a>
+            <a href="#proyectos" data-nav="proyectos">Proyectos</a>
+            <a href="#sobre-mi" data-nav="sobre-mi">Sobre mí</a>
+            <a href="#contacto" data-nav="contacto">Contacto</a>
+          </nav>
+          <div class="vitals" aria-hidden="true">
+            <div class="hearts"><span data-sprite="heart"></span><span data-sprite="heart"></span><span data-sprite="heart"></span></div>
+            <div class="xp"><i id="xpFill"></i></div>
+            <p class="vitals__zone" id="zoneName">Inicio</p>
+          </div>
+        </div>
+      </aside>
+
+      <main id="contenido">
+        <section class="title-screen" id="inicio" aria-labelledby="heroTitle">
+          <div class="title-screen__text">
+            <p class="title-screen__hello">Hola, soy</p>
+            <h1 id="heroTitle" data-bind="name">Tu nombre</h1>
+            <p class="title-screen__role" data-bind="role">Estudiante de Ingeniería de Software</p>
+            <a class="start" href="#proyectos"><span class="cursor" aria-hidden="true">▶</span> Presiona start</a>
+          </div>
+          <div class="scene" id="scene" role="img" aria-label="Estudio musical pixel art con consola, monitores y personaje"></div>
+        </section>
+
+        <section class="block" id="proyectos" aria-labelledby="projectsTitle">
+          <header class="block__head">
+            <h2 id="projectsTitle">Elige un cartucho</h2>
+            <span class="tag" id="projectCount" aria-live="polite">0 proyectos</span>
+          </header>
+          <p class="project-status" id="projectStatus" role="status" aria-live="polite">Cargando proyectos…</p>
+          <div class="project-grid" id="projectGrid" aria-label="Proyectos publicados">
+            <article class="project-card project-card--preview">
+              <div class="project-card__image-wrap"><span class="project-card__placeholder" data-sprite="cartridge" aria-hidden="true"></span></div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Cartucho de muestra</h3>
+                <p class="project-card__description">Tus proyectos publicados aparecerán aquí.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="block block--about" id="sobre-mi" aria-labelledby="aboutTitle">
+          <h2 class="sr-only" id="aboutTitle">Sobre mí</h2>
+          <div class="window dialog">
+            <span class="window__tab">Jugador</span>
+            <div class="dialog__face" data-sprite="hero" aria-hidden="true"></div>
+            <p class="dialog__text" id="aboutText" aria-live="off"></p>
+            <span class="dialog__more" aria-hidden="true">▼</span>
+          </div>
+          <div class="window stats">
+            <span class="window__tab">Estadísticas</span>
+            <ul class="stats__list" id="skillList"></ul>
+          </div>
+        </section>
+
+        <section class="block block--contact" id="contacto" aria-labelledby="contactTitle">
+          <div class="window save-point">
+            <span class="window__tab">Punto de guardado</span>
+            <div class="save-point__icon" data-sprite="floppy" aria-hidden="true"></div>
+            <div class="save-point__body">
+              <h2 id="contactTitle">¿Hablamos?</h2>
+              <p>Escríbeme si tienes una pregunta, una idea o una vacante.</p>
+              <div class="choices">
+                <a class="choice" id="contactLink" href="#" target="_blank" rel="noopener noreferrer" hidden><span class="cursor" aria-hidden="true">▶</span> Redactar correo</a>
+                <a class="choice" id="phoneLink" href="#" target="_blank" rel="noopener noreferrer" hidden><span class="cursor" aria-hidden="true">▶</span> WhatsApp</a>
+                <a class="choice" id="instagramLink" href="#" target="_blank" rel="noopener noreferrer" hidden><span class="cursor" aria-hidden="true">▶</span> Instagram</a>
+                <a class="choice" id="githubLink" href="#" target="_blank" rel="noopener noreferrer" hidden><span class="cursor" aria-hidden="true">▶</span> GitHub</a>
+                <a class="choice" id="linkedinLink" href="#" target="_blank" rel="noopener noreferrer" hidden><span class="cursor" aria-hidden="true">▶</span> LinkedIn</a>
+              </div>
+              <p class="contact__hint" id="contactHint">Falta configurar tu correo en js/config.js.</p>
+            </div>
+          </div>
+        </section>
+
+        <footer class="site-footer">
+          <p>© <span id="currentYear"></span> <span data-bind="name">Portafolio</span></p>
+          <div>
+            <a href="../backoffice/login.html">Administrar mis proyectos</a>
+            <a href="#inicio">Volver al inicio ▲</a>
+          </div>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
