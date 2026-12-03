@@ -9,7 +9,8 @@ window.portfolioConfig = Object.freeze({
   github: "",
   projectDownloads: {
     "MNSN — Métodos Numéricos Computacionales": "downloads/GaussJordan.zip",
-    "PetFindr — Búsqueda y reporte de mascotas": "downloads/PetFindrProceso.zip"
+    "PetFindr — Búsqueda y reporte de mascotas": "downloads/PetFindrProceso.zip",
+    "Calculadora de Regla de Tres": "downloads/ReglaDeTres.zip"
   },
   about: "Soy estudiante de Ingeniería en Software en el ITSON y actualmente curso el 3er año. Hablo español e inglés.",
   skills: [
