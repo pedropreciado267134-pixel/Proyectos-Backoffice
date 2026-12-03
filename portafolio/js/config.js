@@ -12,7 +12,7 @@ window.portfolioConfig = Object.freeze({
     "PetFindr — Búsqueda y reporte de mascotas": "downloads/PetFindrProceso.zip",
     "Calculadora de Regla de Tres": "downloads/ReglaDeTres.zip"
   },
-  about: "Soy estudiante de Ingeniería en Software en el ITSON y actualmente curso el 3er año. Hablo español e inglés.",
+  about: "Soy estudiante de Ingeniería en Software en ITSON y actualmente curso el 3er año. Hablo español e inglés.",
   skills: [
     { name: "HTML y CSS", level: 4 },
     { name: "Java", level: 3 },
