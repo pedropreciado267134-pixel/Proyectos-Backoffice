@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Administra los proyectos de tu portafolio">
+  <title>Proyectos | Backoffice</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="dashboard-page">
+  <header class="topbar" id="topbar" hidden>
+    <a class="brand" href="home.html">Mi portafolio</a>
+    <div class="topbar__actions">
+      <span id="userGreeting"></span>
+      <a id="portfolioLink" href="../portafolio/index.html" hidden>Ver mi portafolio</a>
+      <button type="button" class="btn btn--secondary btn--compact" id="logoutButton">Cerrar sesión</button>
+    </div>
+  </header>
+
+  <main class="dashboard" id="dashboard" hidden>
+    <section class="dashboard__intro">
+      <div>
+        <p class="eyebrow">BACKOFFICE</p>
+        <h1>Mis proyectos</h1>
+        <p>Administra los proyectos que aparecen en tu portafolio.</p>
+      </div>
+      <button type="button" class="btn add-button" id="showFormButton">+ Agregar proyecto</button>
+    </section>
+
+    <section class="project-form-panel" id="projectFormPanel" hidden>
+      <div class="section-heading">
+        <h2 id="projectFormTitle">Nuevo proyecto</h2>
+        <button type="button" class="text-button" id="cancelFormButton">Cancelar</button>
+      </div>
+      <form id="projectForm">
+        <div class="field">
+          <label for="projectTitle">Título</label>
+          <input type="text" id="projectTitle" name="title" required>
+        </div>
+        <div class="field">
+          <label for="projectDescription">Descripción</label>
+          <textarea id="projectDescription" name="description" rows="4" required></textarea>
+        </div>
+        <div class="field">
+          <label for="projectTechnologies">Tecnologías</label>
+          <input type="text" id="projectTechnologies" name="technologies" placeholder="JavaScript, React, Node.js">
+          <small>Sepáralas con comas.</small>
+        </div>
+        <div class="field">
+          <label for="projectRepository">URL del repositorio (opcional)</label>
+          <input type="url" id="projectRepository" name="repository" placeholder="https://github.com/usuario/proyecto">
+        </div>
+        <div class="field">
+          <label for="projectImages">URLs de imágenes (opcional)</label>
+          <input type="text" id="projectImages" name="images" placeholder="https://sitio.com/imagen.jpg">
+          <small>Separa varias URLs con comas.</small>
+        </div>
+        <button type="submit" class="btn" id="saveProjectButton">Guardar proyecto</button>
+      </form>
+    </section>
+
+    <p class="dashboard-message" id="dashboardMessage" role="status" aria-live="polite"></p>
+    <section class="projects-grid" id="projectsList" aria-label="Proyectos"></section>
+  </main>
+  <main class="card access-error" id="accessError" hidden>
+    <h1>No se pudo validar la sesión</h1>
+    <p id="accessErrorMessage">Intenta de nuevo en unos momentos.</p>
+    <a href="login.html">Volver al inicio de sesión</a>
+  </main>
+  <script src="js/api.js" defer></script>
+  <script src="js/home.js" defer></script>
+</body>
+</html>

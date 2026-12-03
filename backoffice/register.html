@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Crea tu cuenta para administrar tu portafolio">
+  <title>Crear cuenta | Backoffice</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="auth-page">
+  <main class="card">
+    <header class="card__header">
+      <h1>Crea tu cuenta</h1>
+      <p>Completa el formulario para registrarte.</p>
+    </header>
+
+    <form id="registerForm">
+      <div class="field">
+        <label for="name">Nombre completo</label>
+        <input type="text" id="name" name="name" placeholder="Nombre y apellidos" autocomplete="name" minlength="6" required>
+      </div>
+
+      <div class="field">
+        <label for="itsonId">ID ITSON</label>
+        <input type="text" id="itsonId" name="itsonId" placeholder="ID ITSON" inputmode="numeric" autocomplete="off" pattern="[0-9]{6}" maxlength="6" title="Ingresa un ID ITSON de 6 dígitos" required>
+      </div>
+
+      <div class="field">
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" placeholder="tu@correo.com" autocomplete="email" required>
+      </div>
+
+      <div class="field">
+        <label for="password">Contraseña</label>
+        <input type="password" id="password" name="password" placeholder="Contraseña" autocomplete="new-password" minlength="6" required>
+      </div>
+
+      <button type="submit" class="btn">Crear cuenta</button>
+    </form>
+
+    <p class="notice" id="formMessage" role="status" aria-live="polite"></p>
+    <p class="card__footer">¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
+  </main>
+  <script src="js/api.js" defer></script>
+  <script src="js/register.js" defer></script>
+</body>
+</html>
